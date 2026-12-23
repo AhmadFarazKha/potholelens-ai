@@ -1,0 +1,342 @@
+{
+  "project": "PotholeLens AI",
+  "data": "SYNTHETIC seeded road scenes (not real road photography)",
+  "seed": 20261222,
+  "dataset": {
+    "validation_frames": 60,
+    "test_frames": 120,
+    "test_normal_frames": 36,
+    "test_ground_truth_defects": 96
+  },
+  "darkness_threshold_from_validation_f1": 14.0,
+  "iou_match_rule": 0.25,
+  "test_metrics": {
+    "tp": 90,
+    "fp": 2,
+    "fn": 6,
+    "precision": 0.9783,
+    "recall": 0.9375,
+    "f1": 0.9574,
+    "type_accuracy_on_matched": 0.8556,
+    "severity_accuracy_on_matched": 0.6222,
+    "severity_within_one_on_matched": 0.9556,
+    "mean_iou_on_matched": 0.7675
+  },
+  "per_type_recall": {
+    "pothole": {
+      "detected": 43,
+      "total": 48,
+      "recall": 0.8958
+    },
+    "crack": {
+      "detected": 47,
+      "total": 48,
+      "recall": 0.9792
+    }
+  },
+  "severity_counts_detected": {
+    "medium": 24,
+    "low": 28,
+    "high": 18,
+    "severe": 22
+  },
+  "repair_queue_top10": [
+    {
+      "frame_id": "frame-102",
+      "defect_type": "crack",
+      "severity": "severe",
+      "box": {
+        "x0": 122,
+        "y0": 142,
+        "x1": 222,
+        "y1": 184
+      },
+      "area_px": 761,
+      "mean_darkness": 50.56,
+      "priority_score": 64.8,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 1
+    },
+    {
+      "frame_id": "frame-115",
+      "defect_type": "pothole",
+      "severity": "severe",
+      "box": {
+        "x0": 125,
+        "y0": 163,
+        "x1": 181,
+        "y1": 200
+      },
+      "area_px": 983,
+      "mean_darkness": 32.82,
+      "priority_score": 64.71,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 2
+    },
+    {
+      "frame_id": "frame-023",
+      "defect_type": "crack",
+      "severity": "severe",
+      "box": {
+        "x0": 83,
+        "y0": 112,
+        "x1": 166,
+        "y1": 165
+      },
+      "area_px": 1009,
+      "mean_darkness": 41.47,
+      "priority_score": 64.07,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 3
+    },
+    {
+      "frame_id": "frame-090",
+      "defect_type": "pothole",
+      "severity": "severe",
+      "box": {
+        "x0": 123,
+        "y0": 144,
+        "x1": 175,
+        "y1": 177
+      },
+      "area_px": 781,
+      "mean_darkness": 34.75,
+      "priority_score": 63.73,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 4
+    },
+    {
+      "frame_id": "frame-092",
+      "defect_type": "crack",
+      "severity": "severe",
+      "box": {
+        "x0": 164,
+        "y0": 125,
+        "x1": 215,
+        "y1": 160
+      },
+      "area_px": 567,
+      "mean_darkness": 58.93,
+      "priority_score": 63.68,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 5
+    },
+    {
+      "frame_id": "frame-025",
+      "defect_type": "crack",
+      "severity": "severe",
+      "box": {
+        "x0": 98,
+        "y0": 171,
+        "x1": 156,
+        "y1": 204
+      },
+      "area_px": 596,
+      "mean_darkness": 49.49,
+      "priority_score": 62.91,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 6
+    },
+    {
+      "frame_id": "frame-055",
+      "defect_type": "pothole",
+      "severity": "severe",
+      "box": {
+        "x0": 81,
+        "y0": 156,
+        "x1": 139,
+        "y1": 191
+      },
+      "area_px": 1083,
+      "mean_darkness": 30.9,
+      "priority_score": 62.88,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 7
+    },
+    {
+      "frame_id": "frame-028",
+      "defect_type": "pothole",
+      "severity": "severe",
+      "box": {
+        "x0": 170,
+        "y0": 134,
+        "x1": 224,
+        "y1": 165
+      },
+      "area_px": 893,
+      "mean_darkness": 32.55,
+      "priority_score": 62.78,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 8
+    },
+    {
+      "frame_id": "frame-065",
+      "defect_type": "crack",
+      "severity": "severe",
+      "box": {
+        "x0": 62,
+        "y0": 128,
+        "x1": 151,
+        "y1": 170
+      },
+      "area_px": 699,
+      "mean_darkness": 54.9,
+      "priority_score": 62.78,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 9
+    },
+    {
+      "frame_id": "frame-103",
+      "defect_type": "crack",
+      "severity": "severe",
+      "box": {
+        "x0": 120,
+        "y0": 87,
+        "x1": 153,
+        "y1": 131
+      },
+      "area_px": 422,
+      "mean_darkness": 51.33,
+      "priority_score": 62.72,
+      "recommended_action": "Emergency patch within 24h; cone off lane section",
+      "rank": 10
+    }
+  ],
+  "repair_queue_size": 92,
+  "latency_ms_per_frame": 14.64,
+  "missed_defects": [
+    {
+      "frame_id": "frame-001",
+      "defect_type": "pothole",
+      "severity": "low",
+      "subtle": true
+    },
+    {
+      "frame_id": "frame-023",
+      "defect_type": "pothole",
+      "severity": "severe",
+      "subtle": false
+    },
+    {
+      "frame_id": "frame-044",
+      "defect_type": "pothole",
+      "severity": "low",
+      "subtle": true
+    },
+    {
+      "frame_id": "frame-048",
+      "defect_type": "pothole",
+      "severity": "low",
+      "subtle": true
+    },
+    {
+      "frame_id": "frame-051",
+      "defect_type": "pothole",
+      "severity": "severe",
+      "subtle": false
+    },
+    {
+      "frame_id": "frame-063",
+      "defect_type": "crack",
+      "severity": "low",
+      "subtle": true
+    }
+  ],
+  "false_alarms": [
+    {
+      "frame_id": "frame-028",
+      "defect_type": "crack",
+      "severity": "high",
+      "area": 152
+    },
+    {
+      "frame_id": "frame-069",
+      "defect_type": "pothole",
+      "severity": "low",
+      "area": 74
+    }
+  ],
+  "threshold_sweep_validation": [
+    {
+      "threshold": 10.0,
+      "precision": 0.975,
+      "recall": 0.975,
+      "f1": 0.975,
+      "tp": 39,
+      "fp": 1,
+      "fn": 1
+    },
+    {
+      "threshold": 12.0,
+      "precision": 0.975,
+      "recall": 0.975,
+      "f1": 0.975,
+      "tp": 39,
+      "fp": 1,
+      "fn": 1
+    },
+    {
+      "threshold": 14.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 40,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "threshold": 16.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 40,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "threshold": 18.0,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1": 0.9873,
+      "tp": 39,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "threshold": 20.0,
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9744,
+      "tp": 38,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "threshold": 22.0,
+      "precision": 0.9474,
+      "recall": 0.9,
+      "f1": 0.9231,
+      "tp": 36,
+      "fp": 2,
+      "fn": 4
+    },
+    {
+      "threshold": 25.0,
+      "precision": 0.9697,
+      "recall": 0.8,
+      "f1": 0.8767,
+      "tp": 32,
+      "fp": 1,
+      "fn": 8
+    },
+    {
+      "threshold": 28.0,
+      "precision": 0.9355,
+      "recall": 0.725,
+      "f1": 0.8169,
+      "tp": 29,
+      "fp": 2,
+      "fn": 11
+    }
+  ]
+}

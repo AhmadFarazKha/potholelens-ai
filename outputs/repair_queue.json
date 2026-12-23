@@ -1,0 +1,1474 @@
+[
+  {
+    "frame_id": "frame-102",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 122,
+      "y0": 142,
+      "x1": 222,
+      "y1": 184
+    },
+    "area_px": 761,
+    "mean_darkness": 50.56,
+    "priority_score": 64.8,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 1
+  },
+  {
+    "frame_id": "frame-115",
+    "defect_type": "pothole",
+    "severity": "severe",
+    "box": {
+      "x0": 125,
+      "y0": 163,
+      "x1": 181,
+      "y1": 200
+    },
+    "area_px": 983,
+    "mean_darkness": 32.82,
+    "priority_score": 64.71,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 2
+  },
+  {
+    "frame_id": "frame-023",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 83,
+      "y0": 112,
+      "x1": 166,
+      "y1": 165
+    },
+    "area_px": 1009,
+    "mean_darkness": 41.47,
+    "priority_score": 64.07,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 3
+  },
+  {
+    "frame_id": "frame-090",
+    "defect_type": "pothole",
+    "severity": "severe",
+    "box": {
+      "x0": 123,
+      "y0": 144,
+      "x1": 175,
+      "y1": 177
+    },
+    "area_px": 781,
+    "mean_darkness": 34.75,
+    "priority_score": 63.73,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 4
+  },
+  {
+    "frame_id": "frame-092",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 164,
+      "y0": 125,
+      "x1": 215,
+      "y1": 160
+    },
+    "area_px": 567,
+    "mean_darkness": 58.93,
+    "priority_score": 63.68,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 5
+  },
+  {
+    "frame_id": "frame-025",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 98,
+      "y0": 171,
+      "x1": 156,
+      "y1": 204
+    },
+    "area_px": 596,
+    "mean_darkness": 49.49,
+    "priority_score": 62.91,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 6
+  },
+  {
+    "frame_id": "frame-055",
+    "defect_type": "pothole",
+    "severity": "severe",
+    "box": {
+      "x0": 81,
+      "y0": 156,
+      "x1": 139,
+      "y1": 191
+    },
+    "area_px": 1083,
+    "mean_darkness": 30.9,
+    "priority_score": 62.88,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 7
+  },
+  {
+    "frame_id": "frame-028",
+    "defect_type": "pothole",
+    "severity": "severe",
+    "box": {
+      "x0": 170,
+      "y0": 134,
+      "x1": 224,
+      "y1": 165
+    },
+    "area_px": 893,
+    "mean_darkness": 32.55,
+    "priority_score": 62.78,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 8
+  },
+  {
+    "frame_id": "frame-065",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 62,
+      "y0": 128,
+      "x1": 151,
+      "y1": 170
+    },
+    "area_px": 699,
+    "mean_darkness": 54.9,
+    "priority_score": 62.78,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 9
+  },
+  {
+    "frame_id": "frame-103",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 120,
+      "y0": 87,
+      "x1": 153,
+      "y1": 131
+    },
+    "area_px": 422,
+    "mean_darkness": 51.33,
+    "priority_score": 62.72,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 10
+  },
+  {
+    "frame_id": "frame-051",
+    "defect_type": "pothole",
+    "severity": "severe",
+    "box": {
+      "x0": 163,
+      "y0": 108,
+      "x1": 198,
+      "y1": 137
+    },
+    "area_px": 546,
+    "mean_darkness": 41.81,
+    "priority_score": 62.71,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 11
+  },
+  {
+    "frame_id": "frame-083",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 173,
+      "y0": 98,
+      "x1": 207,
+      "y1": 146
+    },
+    "area_px": 409,
+    "mean_darkness": 52.55,
+    "priority_score": 62.43,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 12
+  },
+  {
+    "frame_id": "frame-010",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 187,
+      "y0": 116,
+      "x1": 245,
+      "y1": 167
+    },
+    "area_px": 639,
+    "mean_darkness": 54.37,
+    "priority_score": 62.33,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 13
+  },
+  {
+    "frame_id": "frame-066",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 97,
+      "y0": 155,
+      "x1": 144,
+      "y1": 187
+    },
+    "area_px": 425,
+    "mean_darkness": 52.26,
+    "priority_score": 62.01,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 14
+  },
+  {
+    "frame_id": "frame-028",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 108,
+      "y0": 156,
+      "x1": 160,
+      "y1": 179
+    },
+    "area_px": 365,
+    "mean_darkness": 47.0,
+    "priority_score": 62.0,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 15
+  },
+  {
+    "frame_id": "frame-043",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 172,
+      "y0": 107,
+      "x1": 220,
+      "y1": 144
+    },
+    "area_px": 458,
+    "mean_darkness": 46.43,
+    "priority_score": 61.89,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 16
+  },
+  {
+    "frame_id": "frame-073",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 76,
+      "y0": 127,
+      "x1": 145,
+      "y1": 157
+    },
+    "area_px": 546,
+    "mean_darkness": 36.71,
+    "priority_score": 60.87,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 17
+  },
+  {
+    "frame_id": "frame-088",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 173,
+      "y0": 156,
+      "x1": 260,
+      "y1": 204
+    },
+    "area_px": 617,
+    "mean_darkness": 36.91,
+    "priority_score": 60.86,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 18
+  },
+  {
+    "frame_id": "frame-027",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 198,
+      "y0": 144,
+      "x1": 255,
+      "y1": 167
+    },
+    "area_px": 516,
+    "mean_darkness": 48.37,
+    "priority_score": 60.77,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 19
+  },
+  {
+    "frame_id": "frame-054",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 209,
+      "y0": 188,
+      "x1": 299,
+      "y1": 215
+    },
+    "area_px": 650,
+    "mean_darkness": 48.56,
+    "priority_score": 60.03,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 20
+  },
+  {
+    "frame_id": "frame-090",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 55,
+      "y0": 157,
+      "x1": 104,
+      "y1": 182
+    },
+    "area_px": 376,
+    "mean_darkness": 46.09,
+    "priority_score": 59.26,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 21
+  },
+  {
+    "frame_id": "frame-022",
+    "defect_type": "crack",
+    "severity": "severe",
+    "box": {
+      "x0": 230,
+      "y0": 164,
+      "x1": 279,
+      "y1": 207
+    },
+    "area_px": 451,
+    "mean_darkness": 49.97,
+    "priority_score": 59.2,
+    "recommended_action": "Emergency patch within 24h; cone off lane section",
+    "rank": 22
+  },
+  {
+    "frame_id": "frame-100",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 145,
+      "y0": 192,
+      "x1": 196,
+      "y1": 223
+    },
+    "area_px": 747,
+    "mean_darkness": 32.61,
+    "priority_score": 48.43,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 23
+  },
+  {
+    "frame_id": "frame-115",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 122,
+      "y0": 115,
+      "x1": 156,
+      "y1": 147
+    },
+    "area_px": 407,
+    "mean_darkness": 44.08,
+    "priority_score": 47.22,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 24
+  },
+  {
+    "frame_id": "frame-117",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 124,
+      "y0": 129,
+      "x1": 165,
+      "y1": 153
+    },
+    "area_px": 496,
+    "mean_darkness": 34.44,
+    "priority_score": 47.16,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 25
+  },
+  {
+    "frame_id": "frame-020",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 163,
+      "y0": 157,
+      "x1": 200,
+      "y1": 184
+    },
+    "area_px": 549,
+    "mean_darkness": 34.11,
+    "priority_score": 47.09,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 26
+  },
+  {
+    "frame_id": "frame-072",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 170,
+      "y0": 173,
+      "x1": 220,
+      "y1": 201
+    },
+    "area_px": 746,
+    "mean_darkness": 29.11,
+    "priority_score": 46.93,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 27
+  },
+  {
+    "frame_id": "frame-110",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 159,
+      "y0": 117,
+      "x1": 188,
+      "y1": 140
+    },
+    "area_px": 316,
+    "mean_darkness": 37.56,
+    "priority_score": 46.68,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 28
+  },
+  {
+    "frame_id": "frame-096",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 188,
+      "y0": 114,
+      "x1": 225,
+      "y1": 140
+    },
+    "area_px": 419,
+    "mean_darkness": 50.44,
+    "priority_score": 46.49,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 29
+  },
+  {
+    "frame_id": "frame-067",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 134,
+      "y0": 106,
+      "x1": 158,
+      "y1": 127
+    },
+    "area_px": 255,
+    "mean_darkness": 38.08,
+    "priority_score": 46.4,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 30
+  },
+  {
+    "frame_id": "frame-043",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 118,
+      "y0": 109,
+      "x1": 151,
+      "y1": 131
+    },
+    "area_px": 367,
+    "mean_darkness": 35.75,
+    "priority_score": 46.17,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 31
+  },
+  {
+    "frame_id": "frame-005",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 106,
+      "y0": 131,
+      "x1": 147,
+      "y1": 154
+    },
+    "area_px": 505,
+    "mean_darkness": 32.32,
+    "priority_score": 46.14,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 32
+  },
+  {
+    "frame_id": "frame-028",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 163,
+      "y0": 163,
+      "x1": 196,
+      "y1": 183
+    },
+    "area_px": 152,
+    "mean_darkness": 43.23,
+    "priority_score": 46.05,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 33
+  },
+  {
+    "frame_id": "frame-038",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 183,
+      "y0": 147,
+      "x1": 230,
+      "y1": 172
+    },
+    "area_px": 606,
+    "mean_darkness": 30.72,
+    "priority_score": 45.83,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 34
+  },
+  {
+    "frame_id": "frame-113",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 189,
+      "y0": 169,
+      "x1": 229,
+      "y1": 219
+    },
+    "area_px": 375,
+    "mean_darkness": 38.3,
+    "priority_score": 45.23,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 35
+  },
+  {
+    "frame_id": "frame-031",
+    "defect_type": "pothole",
+    "severity": "high",
+    "box": {
+      "x0": 201,
+      "y0": 156,
+      "x1": 243,
+      "y1": 181
+    },
+    "area_px": 582,
+    "mean_darkness": 30.46,
+    "priority_score": 44.93,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 36
+  },
+  {
+    "frame_id": "frame-070",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 98,
+      "y0": 149,
+      "x1": 156,
+      "y1": 177
+    },
+    "area_px": 226,
+    "mean_darkness": 26.26,
+    "priority_score": 44.42,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 37
+  },
+  {
+    "frame_id": "frame-048",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 201,
+      "y0": 154,
+      "x1": 259,
+      "y1": 179
+    },
+    "area_px": 225,
+    "mean_darkness": 29.75,
+    "priority_score": 42.82,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 38
+  },
+  {
+    "frame_id": "frame-097",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 69,
+      "y0": 149,
+      "x1": 117,
+      "y1": 170
+    },
+    "area_px": 182,
+    "mean_darkness": 29.02,
+    "priority_score": 42.72,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 39
+  },
+  {
+    "frame_id": "frame-109",
+    "defect_type": "crack",
+    "severity": "high",
+    "box": {
+      "x0": 214,
+      "y0": 183,
+      "x1": 290,
+      "y1": 204
+    },
+    "area_px": 246,
+    "mean_darkness": 26.12,
+    "priority_score": 41.54,
+    "recommended_action": "Schedule repair within 1 week",
+    "rank": 40
+  },
+  {
+    "frame_id": "frame-014",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 104,
+      "y0": 173,
+      "x1": 164,
+      "y1": 207
+    },
+    "area_px": 901,
+    "mean_darkness": 20.6,
+    "priority_score": 32.45,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 41
+  },
+  {
+    "frame_id": "frame-056",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 118,
+      "y0": 141,
+      "x1": 169,
+      "y1": 170
+    },
+    "area_px": 654,
+    "mean_darkness": 23.38,
+    "priority_score": 31.99,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 42
+  },
+  {
+    "frame_id": "frame-069",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 142,
+      "y0": 107,
+      "x1": 158,
+      "y1": 130
+    },
+    "area_px": 175,
+    "mean_darkness": 37.45,
+    "priority_score": 31.19,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 43
+  },
+  {
+    "frame_id": "frame-021",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 130,
+      "y0": 165,
+      "x1": 173,
+      "y1": 191
+    },
+    "area_px": 388,
+    "mean_darkness": 22.15,
+    "priority_score": 31.07,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 44
+  },
+  {
+    "frame_id": "frame-052",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 164,
+      "y0": 170,
+      "x1": 199,
+      "y1": 190
+    },
+    "area_px": 355,
+    "mean_darkness": 31.45,
+    "priority_score": 30.99,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 45
+  },
+  {
+    "frame_id": "frame-085",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 158,
+      "y0": 134,
+      "x1": 187,
+      "y1": 153
+    },
+    "area_px": 249,
+    "mean_darkness": 29.68,
+    "priority_score": 30.81,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 46
+  },
+  {
+    "frame_id": "frame-026",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 120,
+      "y0": 186,
+      "x1": 155,
+      "y1": 208
+    },
+    "area_px": 371,
+    "mean_darkness": 27.6,
+    "priority_score": 30.71,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 47
+  },
+  {
+    "frame_id": "frame-091",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 164,
+      "y0": 108,
+      "x1": 185,
+      "y1": 125
+    },
+    "area_px": 159,
+    "mean_darkness": 31.74,
+    "priority_score": 30.45,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 48
+  },
+  {
+    "frame_id": "frame-003",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 133,
+      "y0": 113,
+      "x1": 157,
+      "y1": 130
+    },
+    "area_px": 179,
+    "mean_darkness": 30.32,
+    "priority_score": 30.41,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 49
+  },
+  {
+    "frame_id": "frame-087",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 164,
+      "y0": 203,
+      "x1": 189,
+      "y1": 237
+    },
+    "area_px": 164,
+    "mean_darkness": 30.11,
+    "priority_score": 30.25,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 50
+  },
+  {
+    "frame_id": "frame-114",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 163,
+      "y0": 105,
+      "x1": 195,
+      "y1": 125
+    },
+    "area_px": 127,
+    "mean_darkness": 29.07,
+    "priority_score": 29.87,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 51
+  },
+  {
+    "frame_id": "frame-032",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 120,
+      "y0": 164,
+      "x1": 157,
+      "y1": 188
+    },
+    "area_px": 161,
+    "mean_darkness": 27.7,
+    "priority_score": 29.8,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 52
+  },
+  {
+    "frame_id": "frame-007",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 175,
+      "y0": 114,
+      "x1": 204,
+      "y1": 131
+    },
+    "area_px": 215,
+    "mean_darkness": 29.56,
+    "priority_score": 29.79,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 53
+  },
+  {
+    "frame_id": "frame-057",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 178,
+      "y0": 152,
+      "x1": 210,
+      "y1": 171
+    },
+    "area_px": 268,
+    "mean_darkness": 27.72,
+    "priority_score": 29.67,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 54
+  },
+  {
+    "frame_id": "frame-107",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 117,
+      "y0": 135,
+      "x1": 177,
+      "y1": 157
+    },
+    "area_px": 101,
+    "mean_darkness": 19.82,
+    "priority_score": 29.34,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 55
+  },
+  {
+    "frame_id": "frame-027",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 104,
+      "y0": 115,
+      "x1": 132,
+      "y1": 132
+    },
+    "area_px": 222,
+    "mean_darkness": 31.18,
+    "priority_score": 29.33,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 56
+  },
+  {
+    "frame_id": "frame-002",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 88,
+      "y0": 134,
+      "x1": 117,
+      "y1": 153
+    },
+    "area_px": 255,
+    "mean_darkness": 29.68,
+    "priority_score": 28.59,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 57
+  },
+  {
+    "frame_id": "frame-041",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 185,
+      "y0": 168,
+      "x1": 235,
+      "y1": 200
+    },
+    "area_px": 203,
+    "mean_darkness": 24.91,
+    "priority_score": 28.36,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 58
+  },
+  {
+    "frame_id": "frame-086",
+    "defect_type": "pothole",
+    "severity": "medium",
+    "box": {
+      "x0": 223,
+      "y0": 157,
+      "x1": 268,
+      "y1": 182
+    },
+    "area_px": 564,
+    "mean_darkness": 21.56,
+    "priority_score": 27.99,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 59
+  },
+  {
+    "frame_id": "frame-031",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 83,
+      "y0": 160,
+      "x1": 119,
+      "y1": 195
+    },
+    "area_px": 198,
+    "mean_darkness": 26.26,
+    "priority_score": 27.98,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 60
+  },
+  {
+    "frame_id": "frame-047",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 189,
+      "y0": 185,
+      "x1": 228,
+      "y1": 199
+    },
+    "area_px": 90,
+    "mean_darkness": 23.14,
+    "priority_score": 27.77,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 61
+  },
+  {
+    "frame_id": "frame-046",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 73,
+      "y0": 173,
+      "x1": 111,
+      "y1": 199
+    },
+    "area_px": 208,
+    "mean_darkness": 26.73,
+    "priority_score": 27.62,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 62
+  },
+  {
+    "frame_id": "frame-105",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 71,
+      "y0": 142,
+      "x1": 118,
+      "y1": 157
+    },
+    "area_px": 106,
+    "mean_darkness": 21.41,
+    "priority_score": 26.86,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 63
+  },
+  {
+    "frame_id": "frame-008",
+    "defect_type": "crack",
+    "severity": "medium",
+    "box": {
+      "x0": 220,
+      "y0": 187,
+      "x1": 267,
+      "y1": 207
+    },
+    "area_px": 101,
+    "mean_darkness": 20.82,
+    "priority_score": 25.89,
+    "recommended_action": "Add to next resurfacing batch",
+    "rank": 64
+  },
+  {
+    "frame_id": "frame-069",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 163,
+      "y0": 111,
+      "x1": 175,
+      "y1": 127
+    },
+    "area_px": 74,
+    "mean_darkness": 31.01,
+    "priority_score": 20.28,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 65
+  },
+  {
+    "frame_id": "frame-006",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 141,
+      "y0": 141,
+      "x1": 158,
+      "y1": 170
+    },
+    "area_px": 92,
+    "mean_darkness": 29.6,
+    "priority_score": 20.17,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 66
+  },
+  {
+    "frame_id": "frame-093",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 172,
+      "y0": 109,
+      "x1": 211,
+      "y1": 130
+    },
+    "area_px": 396,
+    "mean_darkness": 22.2,
+    "priority_score": 19.96,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 67
+  },
+  {
+    "frame_id": "frame-104",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 166,
+      "y0": 173,
+      "x1": 190,
+      "y1": 192
+    },
+    "area_px": 154,
+    "mean_darkness": 27.98,
+    "priority_score": 19.96,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 68
+  },
+  {
+    "frame_id": "frame-036",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 129,
+      "y0": 158,
+      "x1": 156,
+      "y1": 177
+    },
+    "area_px": 220,
+    "mean_darkness": 21.92,
+    "priority_score": 19.83,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 69
+  },
+  {
+    "frame_id": "frame-030",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 137,
+      "y0": 110,
+      "x1": 157,
+      "y1": 126
+    },
+    "area_px": 137,
+    "mean_darkness": 22.22,
+    "priority_score": 19.69,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 70
+  },
+  {
+    "frame_id": "frame-034",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 170,
+      "y0": 125,
+      "x1": 200,
+      "y1": 148
+    },
+    "area_px": 174,
+    "mean_darkness": 27.3,
+    "priority_score": 19.66,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 71
+  },
+  {
+    "frame_id": "frame-042",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 163,
+      "y0": 125,
+      "x1": 175,
+      "y1": 140
+    },
+    "area_px": 42,
+    "mean_darkness": 23.48,
+    "priority_score": 19.55,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 72
+  },
+  {
+    "frame_id": "frame-104",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 176,
+      "y0": 105,
+      "x1": 204,
+      "y1": 136
+    },
+    "area_px": 171,
+    "mean_darkness": 27.4,
+    "priority_score": 19.39,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 73
+  },
+  {
+    "frame_id": "frame-098",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 128,
+      "y0": 101,
+      "x1": 147,
+      "y1": 124
+    },
+    "area_px": 102,
+    "mean_darkness": 24.74,
+    "priority_score": 19.25,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 74
+  },
+  {
+    "frame_id": "frame-049",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 110,
+      "y0": 173,
+      "x1": 141,
+      "y1": 193
+    },
+    "area_px": 277,
+    "mean_darkness": 19.92,
+    "priority_score": 19.08,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 75
+  },
+  {
+    "frame_id": "frame-076",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 123,
+      "y0": 164,
+      "x1": 145,
+      "y1": 178
+    },
+    "area_px": 129,
+    "mean_darkness": 23.18,
+    "priority_score": 19.08,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 76
+  },
+  {
+    "frame_id": "frame-074",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 176,
+      "y0": 174,
+      "x1": 200,
+      "y1": 188
+    },
+    "area_px": 142,
+    "mean_darkness": 22.67,
+    "priority_score": 19.0,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 77
+  },
+  {
+    "frame_id": "frame-087",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 194,
+      "y0": 150,
+      "x1": 225,
+      "y1": 168
+    },
+    "area_px": 257,
+    "mean_darkness": 24.6,
+    "priority_score": 18.61,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 78
+  },
+  {
+    "frame_id": "frame-035",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 107,
+      "y0": 182,
+      "x1": 131,
+      "y1": 195
+    },
+    "area_px": 128,
+    "mean_darkness": 21.06,
+    "priority_score": 18.16,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 79
+  },
+  {
+    "frame_id": "frame-053",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 109,
+      "y0": 110,
+      "x1": 127,
+      "y1": 121
+    },
+    "area_px": 74,
+    "mean_darkness": 24.84,
+    "priority_score": 18.16,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 80
+  },
+  {
+    "frame_id": "frame-061",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 190,
+      "y0": 136,
+      "x1": 209,
+      "y1": 160
+    },
+    "area_px": 98,
+    "mean_darkness": 21.79,
+    "priority_score": 18.15,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 81
+  },
+  {
+    "frame_id": "frame-084",
+    "defect_type": "crack",
+    "severity": "low",
+    "box": {
+      "x0": 99,
+      "y0": 160,
+      "x1": 136,
+      "y1": 176
+    },
+    "area_px": 90,
+    "mean_darkness": 21.39,
+    "priority_score": 17.93,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 82
+  },
+  {
+    "frame_id": "frame-004",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 196,
+      "y0": 135,
+      "x1": 216,
+      "y1": 148
+    },
+    "area_px": 91,
+    "mean_darkness": 22.33,
+    "priority_score": 17.84,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 83
+  },
+  {
+    "frame_id": "frame-068",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 200,
+      "y0": 132,
+      "x1": 223,
+      "y1": 149
+    },
+    "area_px": 155,
+    "mean_darkness": 20.3,
+    "priority_score": 17.7,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 84
+  },
+  {
+    "frame_id": "frame-026",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 102,
+      "y0": 162,
+      "x1": 122,
+      "y1": 186
+    },
+    "area_px": 82,
+    "mean_darkness": 22.1,
+    "priority_score": 17.68,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 85
+  },
+  {
+    "frame_id": "frame-029",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 198,
+      "y0": 149,
+      "x1": 224,
+      "y1": 177
+    },
+    "area_px": 90,
+    "mean_darkness": 20.9,
+    "priority_score": 17.47,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 86
+  },
+  {
+    "frame_id": "frame-116",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 211,
+      "y0": 197,
+      "x1": 237,
+      "y1": 212
+    },
+    "area_px": 175,
+    "mean_darkness": 21.62,
+    "priority_score": 17.27,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 87
+  },
+  {
+    "frame_id": "frame-060",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 214,
+      "y0": 176,
+      "x1": 238,
+      "y1": 189
+    },
+    "area_px": 138,
+    "mean_darkness": 22.89,
+    "priority_score": 17.1,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 88
+  },
+  {
+    "frame_id": "frame-082",
+    "defect_type": "crack",
+    "severity": "low",
+    "box": {
+      "x0": 207,
+      "y0": 141,
+      "x1": 231,
+      "y1": 178
+    },
+    "area_px": 84,
+    "mean_darkness": 19.47,
+    "priority_score": 16.93,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 89
+  },
+  {
+    "frame_id": "frame-019",
+    "defect_type": "crack",
+    "severity": "low",
+    "box": {
+      "x0": 70,
+      "y0": 168,
+      "x1": 105,
+      "y1": 185
+    },
+    "area_px": 107,
+    "mean_darkness": 22.19,
+    "priority_score": 16.58,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 90
+  },
+  {
+    "frame_id": "frame-101",
+    "defect_type": "pothole",
+    "severity": "low",
+    "box": {
+      "x0": 235,
+      "y0": 168,
+      "x1": 256,
+      "y1": 182
+    },
+    "area_px": 113,
+    "mean_darkness": 23.83,
+    "priority_score": 16.08,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 91
+  },
+  {
+    "frame_id": "frame-112",
+    "defect_type": "crack",
+    "severity": "low",
+    "box": {
+      "x0": 43,
+      "y0": 189,
+      "x1": 78,
+      "y1": 214
+    },
+    "area_px": 92,
+    "mean_darkness": 19.11,
+    "priority_score": 14.92,
+    "recommended_action": "Monitor; re-inspect next survey pass",
+    "rank": 92
+  }
+]
